@@ -3314,5 +3314,65 @@
       1.0,
       1.0
     ]
+  },
+  "8578275983": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      1852,
+      2460
+    ],
+    "why": "already the right shape"
+  },
+  "8530436308": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      896,
+      1200
+    ],
+    "why": "already the right shape"
+  },
+  "8530436318": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      1792,
+      2400
+    ],
+    "why": "already the right shape"
+  },
+  "8530436306": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      896,
+      1200
+    ],
+    "why": "already the right shape"
+  },
+  "8578299121": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      896,
+      1200
+    ],
+    "why": "already the right shape"
+  },
+  "8530436314": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      1792,
+      2400
+    ],
+    "why": "already the right shape"
   }
 }

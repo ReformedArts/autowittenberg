@@ -2932,5 +2932,23 @@
       1.0
     ],
     "reason": "Entire retro poster with cathedral, text, and watermark"
+  },
+  "8512129370": {
+    "box": [
+      0.3,
+      0.3,
+      0.7,
+      0.7
+    ],
+    "reason": "Martin Luther sticker with quill and book"
+  },
+  "8574974410": {
+    "box": [
+      0.05,
+      0.05,
+      0.95,
+      0.9
+    ],
+    "reason": "All five printable portraits and \"Reformed Arts\" text"
   }
 }

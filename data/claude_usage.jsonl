@@ -332,3 +332,7 @@
 {"time": "2026-11-29T22:54:27+00:00", "purpose": "locate_content", "model": "claude-haiku-4-5-20251001", "in": 2292, "out": 121, "usd": 0.002897}
 {"time": "2026-11-29T22:54:28+00:00", "purpose": "verify_crop", "model": "claude-haiku-4-5-20251001", "in": 1395, "out": 52, "usd": 0.001655}
 {"time": "2026-11-29T22:54:52+00:00", "purpose": "locate_content", "model": "claude-haiku-4-5-20251001", "in": 2292, "out": 123, "usd": 0.002907}
+{"time": "2026-11-30T04:20:34+00:00", "purpose": "locate_content", "model": "claude-haiku-4-5-20251001", "in": 2144, "out": 138, "usd": 0.002834}
+{"time": "2026-11-30T04:20:36+00:00", "purpose": "locate_content", "model": "claude-haiku-4-5-20251001", "in": 2292, "out": 116, "usd": 0.002872}
+{"time": "2026-11-30T04:20:39+00:00", "purpose": "locate_content", "model": "claude-haiku-4-5-20251001", "in": 2255, "out": 115, "usd": 0.00283}
+{"time": "2026-11-30T04:20:42+00:00", "purpose": "generate_instagram_caption", "model": "claude-haiku-4-5-20251001", "in": 964, "out": 266, "usd": 0.002294}

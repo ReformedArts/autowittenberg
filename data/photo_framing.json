@@ -3374,5 +3374,95 @@
       2400
     ],
     "why": "already the right shape"
+  },
+  "8574974410": {
+    "mode": "fit",
+    "why": "content too large to crop safely",
+    "box": [
+      0.05,
+      0.05,
+      0.95,
+      0.9
+    ]
+  },
+  "8525293414": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      1600,
+      2000
+    ],
+    "why": "already the right shape"
+  },
+  "8525293420": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      1600,
+      2000
+    ],
+    "why": "already the right shape"
+  },
+  "8525293412": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      1600,
+      2000
+    ],
+    "why": "already the right shape"
+  },
+  "8573156425": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      1600,
+      2000
+    ],
+    "why": "already the right shape"
+  },
+  "8573156383": {
+    "mode": "crop",
+    "window": [
+      0,
+      0,
+      1600,
+      2000
+    ],
+    "why": "already the right shape"
+  },
+  "8525280106": {
+    "mode": "fit",
+    "why": "content too large to crop safely",
+    "box": [
+      0.05,
+      0.04,
+      0.95,
+      0.96
+    ]
+  },
+  "8525274884": {
+    "mode": "fit",
+    "why": "content too large to crop safely",
+    "box": [
+      0.0,
+      0.15,
+      1.0,
+      1.0
+    ]
+  },
+  "8573156395": {
+    "mode": "fit",
+    "why": "content too large to crop safely",
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ]
   }
 }

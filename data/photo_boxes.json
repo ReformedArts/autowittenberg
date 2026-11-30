@@ -2950,5 +2950,32 @@
       0.9
     ],
     "reason": "All five printable portraits and \"Reformed Arts\" text"
+  },
+  "8525280106": {
+    "box": [
+      0.05,
+      0.04,
+      0.95,
+      0.96
+    ],
+    "reason": "All five portrait artworks and all text including \"Reformed Arts\", \"The Reformers Collection\", and the names of the figures"
+  },
+  "8525274884": {
+    "box": [
+      0.0,
+      0.15,
+      1.0,
+      1.0
+    ],
+    "reason": "All three framed line art portraits and product text"
+  },
+  "8573156395": {
+    "box": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+    ],
+    "reason": "Entire flat graphic with portrait and text fills the frame"
   }
 }

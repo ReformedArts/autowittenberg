@@ -1313,5 +1313,20 @@
       2528
     ],
     "why": "already the right shape"
+  },
+  "8540285454": {
+    "can_crop": true,
+    "window": [
+      0,
+      0,
+      1696,
+      2528
+    ],
+    "why": "already the right shape"
+  },
+  "8622825065": {
+    "can_crop": false,
+    "window": null,
+    "why": "crop vetoed: The left and right edges of the framed poster are cut off"
   }
 }

@@ -2666,7 +2666,43 @@
       "image_url": "https://i.pinimg.com/1200x/ae/b1/95/aeb195f17f13627ee1b8bf1ef400f01a.jpg",
       "launch": false,
       "posted_at": "2026-12-01T07:20:53.487614+00:00"
+    },
+    {
+      "listing_id": 4582155798,
+      "image_id": 8574900308,
+      "palette": "terracotta",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "95 Theses Art",
+      "pin_id": "1099933909048282071",
+      "image_url": "https://i.pinimg.com/1200x/86/a0/79/86a079907677949de7ff4cb04f904852.jpg",
+      "launch": false,
+      "posted_at": "2026-12-02T05:01:35.124096+00:00"
+    },
+    {
+      "listing_id": 4582827339,
+      "image_id": 8627713037,
+      "palette": "amber",
+      "crop_style": "zoom_detail",
+      "headline": "Luther's 95 Theses in one stunning image",
+      "board": "95 Theses Art",
+      "pin_id": "1099933909048282089",
+      "image_url": "https://i.pinimg.com/1200x/48/83/5e/48835e740d73df15ed7717859fba4442.jpg",
+      "launch": false,
+      "posted_at": "2026-12-02T05:02:36.717684+00:00"
+    },
+    {
+      "listing_id": 4582869285,
+      "image_id": 8580206934,
+      "palette": "oxblood",
+      "crop_style": "zoom_detail",
+      "headline": "Reformation history for your church office",
+      "board": "95 Theses Art",
+      "pin_id": "1099933909048282113",
+      "image_url": "https://i.pinimg.com/1200x/1d/bf/7a/1dbf7abf44a4b474fa04a241b240d9cb.jpg",
+      "launch": false,
+      "posted_at": "2026-12-02T05:03:00.584567+00:00"
     }
   ],
-  "last_sync_date": "2026-12-01"
+  "last_sync_date": "2026-12-02"
 }

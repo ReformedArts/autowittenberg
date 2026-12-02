@@ -1328,5 +1328,20 @@
     "can_crop": false,
     "window": null,
     "why": "crop vetoed: The left and right edges of the framed poster are cut off"
+  },
+  "8574900308": {
+    "can_crop": true,
+    "window": [
+      473,
+      0,
+      1807,
+      2000
+    ],
+    "why": "content fits"
+  },
+  "8580206934": {
+    "can_crop": false,
+    "window": null,
+    "why": "content too large to crop safely"
   }
 }

@@ -2977,5 +2977,14 @@
       1.0
     ],
     "reason": "Entire flat graphic with portrait and text fills the frame"
+  },
+  "8647153971": {
+    "box": [
+      0.15,
+      0.08,
+      0.95,
+      0.98
+    ],
+    "reason": "Framed canvas print with 95 Theses text and artwork"
   }
 }

@@ -2702,7 +2702,43 @@
       "image_url": "https://i.pinimg.com/1200x/1d/bf/7a/1dbf7abf44a4b474fa04a241b240d9cb.jpg",
       "launch": false,
       "posted_at": "2026-12-02T05:03:00.584567+00:00"
+    },
+    {
+      "listing_id": 4585379930,
+      "image_id": 8647153971,
+      "palette": "oxblood",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "95 Theses Art",
+      "pin_id": "1099933909048357693",
+      "image_url": "https://i.pinimg.com/1200x/c6/65/c9/c665c9baf08344a517918e3f096e1bbe.jpg",
+      "launch": false,
+      "posted_at": "2026-12-03T05:05:19.994088+00:00"
+    },
+    {
+      "listing_id": 4588740908,
+      "image_id": 8625127914,
+      "palette": "terracotta",
+      "crop_style": "cover_top",
+      "headline": "Front-and-back design that sparks debates",
+      "board": "Reformed Gifts",
+      "pin_id": "1099933909048357707",
+      "image_url": "https://i.pinimg.com/1200x/d9/c7/9c/d9c79cb3fc4272cb7519159810d4494a.jpg",
+      "launch": false,
+      "posted_at": "2026-12-03T05:06:36.903949+00:00"
+    },
+    {
+      "listing_id": 4592877797,
+      "image_id": 8657433024,
+      "palette": "gold",
+      "crop_style": "zoom_detail",
+      "headline": "Reformed theology apparel with meaning",
+      "board": "Reformed Gifts",
+      "pin_id": "1099933909048357721",
+      "image_url": "https://i.pinimg.com/1200x/60/fc/0e/60fc0e2468c62ab7b710d429fb7e79c4.jpg",
+      "launch": false,
+      "posted_at": "2026-12-03T05:07:01.135148+00:00"
     }
   ],
-  "last_sync_date": "2026-12-02"
+  "last_sync_date": "2026-12-03"
 }

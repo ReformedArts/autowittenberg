@@ -2798,6 +2798,30 @@
       "image_url": "https://i.pinimg.com/1200x/46/db/e6/46dbe60fefc9a0a25dfdffc531276847.jpg",
       "launch": false,
       "posted_at": "2026-12-04T14:55:37.071458+00:00"
+    },
+    {
+      "listing_id": 4585359929,
+      "image_id": 8599266252,
+      "palette": "terracotta",
+      "crop_style": "cover_top",
+      "headline": "Minimalist Bible art for bold faith",
+      "board": "Scripture Art",
+      "pin_id": "1099933909048499155",
+      "image_url": "https://i.pinimg.com/1200x/66/a5/72/66a572401cdf4667022cf46b4333e00f.jpg",
+      "launch": false,
+      "posted_at": "2026-12-04T22:31:51.412566+00:00"
+    },
+    {
+      "listing_id": 4586191278,
+      "image_id": 8615630554,
+      "palette": "gold",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Scripture Art",
+      "pin_id": "1099933909048499173",
+      "image_url": "https://i.pinimg.com/1200x/ff/68/46/ff68463d1856bcf1118b3d0a7d047599.jpg",
+      "launch": false,
+      "posted_at": "2026-12-04T22:32:14.465741+00:00"
     }
   ],
   "last_sync_date": "2026-12-04"

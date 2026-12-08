@@ -2966,7 +2966,43 @@
       "image_url": "https://i.pinimg.com/1200x/3f/ff/7c/3fff7ce71c93e35666c2a24c5fcc1ac5.jpg",
       "launch": false,
       "posted_at": "2026-12-07T02:07:02.694155+00:00"
+    },
+    {
+      "listing_id": 4582203171,
+      "image_id": 8623020077,
+      "palette": "oxblood",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Reformed Art",
+      "pin_id": "1099933909048752640",
+      "image_url": "https://i.pinimg.com/1200x/7f/3d/3f/7f3d3f0cedb0b92f0e614c63e73a86a4.jpg",
+      "launch": false,
+      "posted_at": "2026-12-08T00:48:17.000134+00:00"
+    },
+    {
+      "listing_id": 4430034814,
+      "image_id": 7551672056,
+      "palette": "terracotta",
+      "crop_style": "zoom_detail",
+      "headline": "Chic black & white reformation inspiration",
+      "board": "Reformed Art",
+      "pin_id": "1099933909048752668",
+      "image_url": "https://i.pinimg.com/1200x/03/98/b8/0398b81f651681a32a6dfe0d1727d109.jpg",
+      "launch": false,
+      "posted_at": "2026-12-08T00:49:20.865149+00:00"
+    },
+    {
+      "listing_id": 4430182421,
+      "image_id": 7538015166,
+      "palette": "oxblood",
+      "crop_style": "cover_center",
+      "headline": "Daily reminder of hope and truth",
+      "board": "Reformed Gifts",
+      "pin_id": "1099933909048752688",
+      "image_url": "https://i.pinimg.com/1200x/ea/8f/29/ea8f29a6ac00f64f0628457f5b201645.jpg",
+      "launch": false,
+      "posted_at": "2026-12-08T00:49:44.315624+00:00"
     }
   ],
-  "last_sync_date": "2026-12-07"
+  "last_sync_date": "2026-12-08"
 }

@@ -3062,7 +3062,31 @@
       "image_url": "https://i.pinimg.com/1200x/36/d0/9f/36d09f1fba2ad64ecffe2550a66a293d.jpg",
       "launch": false,
       "posted_at": "2026-12-08T23:36:34.480813+00:00"
+    },
+    {
+      "listing_id": 4575544776,
+      "image_id": 8525280106,
+      "palette": "amber",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Reformed Art",
+      "pin_id": "1099933909048851014",
+      "image_url": "https://i.pinimg.com/1200x/f7/6b/6f/f76b6fa81db0d100fd5c4c726ceb22b9.jpg",
+      "launch": false,
+      "posted_at": "2026-12-09T07:59:05.052284+00:00"
+    },
+    {
+      "listing_id": 4576248014,
+      "image_id": 8530563760,
+      "palette": "terracotta",
+      "crop_style": "cover_top",
+      "headline": "Perfect gift for seminary students & theology lovers",
+      "board": "Retro Travel Posters",
+      "pin_id": "1099933909048851041",
+      "image_url": "https://i.pinimg.com/1200x/a0/51/49/a05149d9564609a0e73706de32489824.jpg",
+      "launch": false,
+      "posted_at": "2026-12-09T08:00:02.737924+00:00"
     }
   ],
-  "last_sync_date": "2026-12-08"
+  "last_sync_date": "2026-12-09"
 }

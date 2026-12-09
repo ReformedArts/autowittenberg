@@ -1443,5 +1443,15 @@
     "can_crop": false,
     "window": null,
     "why": "content too large to crop safely"
+  },
+  "8525280106": {
+    "can_crop": false,
+    "window": null,
+    "why": "content too large to crop safely"
+  },
+  "8530563760": {
+    "can_crop": false,
+    "window": null,
+    "why": "content too large to crop safely"
   }
 }

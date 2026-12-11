@@ -1493,5 +1493,15 @@
       2400
     ],
     "why": "already the right shape"
+  },
+  "8625126844": {
+    "can_crop": false,
+    "window": null,
+    "why": "content too large to crop safely"
+  },
+  "8705259121": {
+    "can_crop": false,
+    "window": null,
+    "why": "content too large to crop safely"
   }
 }

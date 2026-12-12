@@ -3218,7 +3218,31 @@
       "image_url": "https://i.pinimg.com/1200x/4e/e0/62/4ee062443f3ecfd974724406ec5d3b5d.jpg",
       "launch": false,
       "posted_at": "2026-12-11T22:00:34.326427+00:00"
+    },
+    {
+      "listing_id": 4592881529,
+      "image_id": 8662713588,
+      "palette": "amber",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Reformed Gifts",
+      "pin_id": "1099933909049094487",
+      "image_url": "https://i.pinimg.com/1200x/79/80/1b/79801be985dd96db8b625156c7076620.jpg",
+      "launch": false,
+      "posted_at": "2026-12-12T11:52:21.599710+00:00"
+    },
+    {
+      "listing_id": 4593516421,
+      "image_id": 8710410123,
+      "palette": "oxblood",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Reformed Art",
+      "pin_id": "1099933909049094501",
+      "image_url": "https://i.pinimg.com/1200x/d7/1a/8e/d71a8e905ba1d9fb923aa0a6f7a5ddb3.jpg",
+      "launch": false,
+      "posted_at": "2026-12-12T11:53:37.764400+00:00"
     }
   ],
-  "last_sync_date": "2026-12-11"
+  "last_sync_date": "2026-12-12"
 }

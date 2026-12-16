@@ -3374,7 +3374,43 @@
       "image_url": "https://i.pinimg.com/1200x/13/5f/72/135f72d5382093e4beac01cc888c8d88.jpg",
       "launch": false,
       "posted_at": "2026-12-15T06:43:57.892700+00:00"
+    },
+    {
+      "listing_id": 4592332540,
+      "image_id": 8700881475,
+      "palette": "amber",
+      "crop_style": "cover_top",
+      "headline": "Armor of God meets vintage travel poster",
+      "board": "Scripture Art",
+      "pin_id": "1099933909049381536",
+      "image_url": "https://i.pinimg.com/1200x/82/37/bf/8237bfb7ea59406b31f1604c6f4a803b.jpg",
+      "launch": false,
+      "posted_at": "2026-12-16T02:40:52.564224+00:00"
+    },
+    {
+      "listing_id": 4592333410,
+      "image_id": 8653060240,
+      "palette": "oxblood",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Narnia & Literary Art",
+      "pin_id": "1099933909049381562",
+      "image_url": "https://i.pinimg.com/1200x/1d/33/1f/1d331fda2071857f50ea67e4d8eda8e4.jpg",
+      "launch": false,
+      "posted_at": "2026-12-16T02:41:56.613563+00:00"
+    },
+    {
+      "listing_id": 4592334294,
+      "image_id": 8700895607,
+      "palette": "terracotta",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Reformed Art",
+      "pin_id": "1099933909049381576",
+      "image_url": "https://i.pinimg.com/1200x/ad/e8/ea/ade8eafe471558ea8afee3eb2f0e118d.jpg",
+      "launch": false,
+      "posted_at": "2026-12-16T02:42:21.720133+00:00"
     }
   ],
-  "last_sync_date": "2026-12-15"
+  "last_sync_date": "2026-12-16"
 }

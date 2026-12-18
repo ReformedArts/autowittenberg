@@ -3530,7 +3530,31 @@
       "image_url": "https://i.pinimg.com/1200x/98/be/3c/98be3c3c96acac8cc9a7c7a402d62718.jpg",
       "launch": false,
       "posted_at": "2026-12-17T23:54:52.641029+00:00"
+    },
+    {
+      "listing_id": 4573768644,
+      "image_id": 8559997025,
+      "palette": "terracotta",
+      "crop_style": "cover_top",
+      "headline": "Perfect gift for pastors and theology students",
+      "board": "Reformed Gifts",
+      "pin_id": "1099933909049543092",
+      "image_url": "https://i.pinimg.com/1200x/db/bf/a3/dbbfa3b44604fda135198e3a3633f0fd.jpg",
+      "launch": false,
+      "posted_at": "2026-12-18T05:28:10.385049+00:00"
+    },
+    {
+      "listing_id": 4575544776,
+      "image_id": 8525274884,
+      "palette": "gold",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Reformed Art",
+      "pin_id": "1099933909049543097",
+      "image_url": "https://i.pinimg.com/1200x/cc/ff/c2/ccffc2e0ca9a8f9513b8fcfb2ba5cb3c.jpg",
+      "launch": false,
+      "posted_at": "2026-12-18T05:29:19.780413+00:00"
     }
   ],
-  "last_sync_date": "2026-12-17"
+  "last_sync_date": "2026-12-18"
 }

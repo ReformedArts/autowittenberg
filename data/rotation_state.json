@@ -3590,7 +3590,31 @@
       "image_url": "https://i.pinimg.com/1200x/1c/5b/2a/1c5b2a9f90ade2923121e8edfcae7262.jpg",
       "launch": false,
       "posted_at": "2026-12-18T21:10:14.478990+00:00"
+    },
+    {
+      "listing_id": 4577552753,
+      "image_id": 8540285458,
+      "palette": "terracotta",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Retro Travel Posters",
+      "pin_id": "1099933909049623943",
+      "image_url": "https://i.pinimg.com/1200x/77/4c/1c/774c1c6547b1a62d1490101271610404.jpg",
+      "launch": false,
+      "posted_at": "2026-12-19T05:45:29.913418+00:00"
+    },
+    {
+      "listing_id": 4578269384,
+      "image_id": 8593418211,
+      "palette": "amber",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Reformed Art",
+      "pin_id": "1099933909049623963",
+      "image_url": "https://i.pinimg.com/1200x/2c/83/4f/2c834fd78f6d15a95424082e104a6cd6.jpg",
+      "launch": false,
+      "posted_at": "2026-12-19T05:46:41.825874+00:00"
     }
   ],
-  "last_sync_date": "2026-12-18"
+  "last_sync_date": "2026-12-19"
 }

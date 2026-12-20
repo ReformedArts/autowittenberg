@@ -3650,7 +3650,31 @@
       "image_url": "https://i.pinimg.com/1200x/15/16/75/151675573362b5a55b2b34324be36667.jpg",
       "launch": false,
       "posted_at": "2026-12-19T23:35:32.999862+00:00"
+    },
+    {
+      "listing_id": 4582869285,
+      "image_id": 8580207712,
+      "palette": "gold",
+      "crop_style": "cover_top",
+      "headline": "Navy and gold manuscript-inspired design",
+      "board": "95 Theses Art",
+      "pin_id": "1099933909049695305",
+      "image_url": "https://i.pinimg.com/1200x/46/3f/e1/463fe1b9cbd9b6af6c1d4e3728f30058.jpg",
+      "launch": false,
+      "posted_at": "2026-12-20T02:25:10.528258+00:00"
+    },
+    {
+      "listing_id": 4585379930,
+      "image_id": 8599314776,
+      "palette": "gold",
+      "crop_style": "zoom_detail",
+      "headline": "Perfect gift for pastors and theology students",
+      "board": "95 Theses Art",
+      "pin_id": "1099933909049695338",
+      "image_url": "https://i.pinimg.com/1200x/28/c5/68/28c5681f0900486bed7f4ea36fbe68e0.jpg",
+      "launch": false,
+      "posted_at": "2026-12-20T02:26:25.798657+00:00"
     }
   ],
-  "last_sync_date": "2026-12-19"
+  "last_sync_date": "2026-12-20"
 }

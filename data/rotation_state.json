@@ -3883,7 +3883,19 @@
       "image_url": "https://i.pinimg.com/1200x/56/7c/15/567c152dfb539d5066e5877eecab32cf.jpg",
       "launch": false,
       "posted_at": "2026-12-23T21:37:37.420941+00:00"
+    },
+    {
+      "listing_id": 4593473167,
+      "image_id": 8662261434,
+      "palette": "amber",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Narnia & Literary Art",
+      "pin_id": "1099933909050011109",
+      "image_url": "https://i.pinimg.com/1200x/cc/1d/26/cc1d26360c22b4b31487b3be930adde5.jpg",
+      "launch": false,
+      "posted_at": "2026-12-24T01:57:43.582144+00:00"
     }
   ],
-  "last_sync_date": "2026-12-23"
+  "last_sync_date": "2026-12-24"
 }

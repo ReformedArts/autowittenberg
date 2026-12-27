@@ -1683,5 +1683,15 @@
     "can_crop": false,
     "window": null,
     "why": "content too large to crop safely"
+  },
+  "8540288150": {
+    "can_crop": true,
+    "window": [
+      0,
+      0,
+      1073,
+      1600
+    ],
+    "why": "already the right shape"
   }
 }

@@ -4171,7 +4171,43 @@
       "image_url": "https://i.pinimg.com/1200x/8b/15/2a/8b152a8d5f24c49295502e01efc643a3.jpg",
       "launch": false,
       "posted_at": "2026-12-28T19:28:14.287180+00:00"
+    },
+    {
+      "listing_id": 4592881529,
+      "image_id": 8662713584,
+      "palette": "oxblood",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Reformed Gifts",
+      "pin_id": "1099933909050404366",
+      "image_url": "https://i.pinimg.com/1200x/ab/f3/82/abf3826fc5be7bab2e51aec47a4a30ae.jpg",
+      "launch": false,
+      "posted_at": "2026-12-29T02:37:11.101883+00:00"
+    },
+    {
+      "listing_id": 4593516421,
+      "image_id": 8710410133,
+      "palette": "gold",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Reformed Art",
+      "pin_id": "1099933909050404400",
+      "image_url": "https://i.pinimg.com/1200x/bb/02/6c/bb026c9f289e40d3db288626bafb2b1a.jpg",
+      "launch": false,
+      "posted_at": "2026-12-29T02:38:16.502321+00:00"
+    },
+    {
+      "listing_id": 4432882785,
+      "image_id": 7551655794,
+      "palette": "amber",
+      "crop_style": "cover_top",
+      "headline": "Meaningful gift for faith-filled spaces",
+      "board": "Scripture Art",
+      "pin_id": "1099933909050404413",
+      "image_url": "https://i.pinimg.com/1200x/ab/ce/5d/abce5d31f9e546d9a52437ed8f6628ff.jpg",
+      "launch": false,
+      "posted_at": "2026-12-29T02:38:41.571215+00:00"
     }
   ],
-  "last_sync_date": "2026-12-28"
+  "last_sync_date": "2026-12-29"
 }

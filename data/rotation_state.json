@@ -4207,6 +4207,30 @@
       "image_url": "https://i.pinimg.com/1200x/ab/ce/5d/abce5d31f9e546d9a52437ed8f6628ff.jpg",
       "launch": false,
       "posted_at": "2026-12-29T02:38:41.571215+00:00"
+    },
+    {
+      "listing_id": 4571717512,
+      "image_id": 8516221390,
+      "palette": "oxblood",
+      "crop_style": "cover_top",
+      "headline": "Printable typography in 4 color styles",
+      "board": "Scripture Art",
+      "pin_id": "1099933909050457744",
+      "image_url": "https://i.pinimg.com/1200x/5d/77/55/5d7755609b1d0a33d5615eacdb8d49b3.jpg",
+      "launch": false,
+      "posted_at": "2026-12-29T18:04:16.029138+00:00"
+    },
+    {
+      "listing_id": 4576209407,
+      "image_id": 8530436306,
+      "palette": "gold",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Narnia & Literary Art",
+      "pin_id": "1099933909050457773",
+      "image_url": "https://i.pinimg.com/1200x/9b/71/17/9b711759247e64260c0425ac660707d3.jpg",
+      "launch": false,
+      "posted_at": "2026-12-29T18:04:38.858497+00:00"
     }
   ],
   "last_sync_date": "2026-12-29"

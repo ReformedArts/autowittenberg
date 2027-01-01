@@ -4387,6 +4387,30 @@
       "image_url": "https://i.pinimg.com/1200x/3a/be/bb/3abebbeeaab3217f1dcc5bec01f9e79d.jpg",
       "launch": false,
       "posted_at": "2027-01-01T02:47:17.813440+00:00"
+    },
+    {
+      "listing_id": 4607943731,
+      "image_id": 8782103858,
+      "palette": "oxblood",
+      "crop_style": "cover_center",
+      "headline": "Advent mantel decor with theological depth",
+      "board": "Reformed Art",
+      "pin_id": "1099933909050704229",
+      "image_url": "https://i.pinimg.com/1200x/fa/db/4b/fadb4b36ea9b92004f9cbf6d19304f6d.jpg",
+      "launch": false,
+      "posted_at": "2027-01-01T18:53:33.383756+00:00"
+    },
+    {
+      "listing_id": 4609350834,
+      "image_id": 8793190986,
+      "palette": "terracotta",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Scripture Art",
+      "pin_id": "1099933909050704258",
+      "image_url": "https://i.pinimg.com/1200x/f2/69/0a/f2690a43a7bb001d44e436db88c2b310.jpg",
+      "launch": false,
+      "posted_at": "2027-01-01T18:53:56.478147+00:00"
     }
   ],
   "last_sync_date": "2027-01-01"

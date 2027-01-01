@@ -4363,7 +4363,31 @@
       "image_url": "https://i.pinimg.com/1200x/bb/4b/bc/bb4bbcc01fc993bd2af206abb71bb7f4.jpg",
       "launch": false,
       "posted_at": "2026-12-31T21:53:24.723913+00:00"
+    },
+    {
+      "listing_id": 4593473167,
+      "image_id": 8710097961,
+      "palette": "terracotta",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Narnia & Literary Art",
+      "pin_id": "1099933909050652503",
+      "image_url": "https://i.pinimg.com/1200x/d5/c6/ba/d5c6bab9e5281b1d4642efc247ba77fe.jpg",
+      "launch": false,
+      "posted_at": "2027-01-01T02:46:06.656569+00:00"
+    },
+    {
+      "listing_id": 4593487016,
+      "image_id": 8710084177,
+      "palette": "amber",
+      "crop_style": "fit",
+      "headline": null,
+      "board": "Retro Travel Posters",
+      "pin_id": "1099933909050652510",
+      "image_url": "https://i.pinimg.com/1200x/3a/be/bb/3abebbeeaab3217f1dcc5bec01f9e79d.jpg",
+      "launch": false,
+      "posted_at": "2027-01-01T02:47:17.813440+00:00"
     }
   ],
-  "last_sync_date": "2026-12-31"
+  "last_sync_date": "2027-01-01"
 }
